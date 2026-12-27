@@ -1,0 +1,38 @@
+Data row,Company,Input end,Document,Candidate accession,Form,Status
+1,ORCL,2025-05-31,Oracle 2026 FY Q4 release tables,0001193125-26-265848,8-K,Period match only - document not rechecked
+2,ORCL,2025-08-31,"Oracle 2027 FY Q1 earnings release, prior-year comparative",0001193125-26-387905,8-K,Period match only - document not rechecked
+3,ORCL,2025-11-30,"Oracle 2027 FY Q2 earnings release, prior-year comparative",0001193125-26-495937,8-K,Period match only - document not rechecked
+4,ORCL,2026-02-28,Oracle 2026 FY Q3 earnings release,0001193125-26-100148,8-K,Period match only - document not rechecked
+5,ORCL,2026-05-31,Oracle 2026 FY Q4 release tables,0001193125-26-265848,8-K,Period match only - document not rechecked
+6,ORCL,2026-08-31,Oracle 2027 FY Q1 earnings release,0001193125-26-387905,8-K,Period match only - document not rechecked
+7,ORCL,2026-11-30,Oracle 2027 FY Q2 earnings release / 10-Q agrees,0001193125-26-495937,8-K,Period match only - document not rechecked
+8,ORCL,2025-08-31,"Oracle 2027 FY Q1 earnings release, prior-year comparative",0001193125-26-387905,8-K,Period match only - document not rechecked
+9,ORCL,2025-11-30,"Oracle 2027 FY Q2 earnings release, prior-year comparative",0001193125-26-495937,8-K,Period match only - document not rechecked
+10,ORCL,2026-08-31,Oracle 2027 FY Q1 earnings release,0001193125-26-387905,8-K,Period match only - document not rechecked
+11,ORCL,2026-11-30,Oracle 2027 FY Q2 earnings release,0001193125-26-495937,8-K,Period match only - document not rechecked
+12,GOOGL,2025-03-31,"Alphabet 2026 Q1 10-Q (company copy), prior-year comparative",0001652044-26-000048,10-Q,Period match only - document not rechecked
+13,GOOGL,2026-03-31,Alphabet 2026 Q1 10-Q (company copy),0001652044-26-000048,10-Q,Period match only - document not rechecked
+14,GOOGL,2025-09-30,"Alphabet 2026 Q3 10-Q (company copy), prior-year comparative",0001652044-26-000084,10-Q,Period match only - document not rechecked
+15,GOOGL,2026-09-30,Alphabet 2026 Q3 10-Q (company copy),0001652044-26-000084,10-Q,Period match only - document not rechecked
+16,AMZN,2024-06-30,"Amazon 2025 Q2 10-Q (company copy), prior-year comparative",0001018724-25-000086,10-Q,Period match only - document not rechecked
+17,AMZN,2025-06-30,Amazon 2025 Q2 10-Q (company copy),0001018724-25-000086,10-Q,Period match only - document not rechecked
+18,ORCL,2024-11-30,"Oracle 2026 FY Q2 10-Q (company copy), prior-year comparative",0001193125-25-315925,10-Q,Period match only - document not rechecked
+19,ORCL,2025-02-28,"Oracle 2026 FY Q3 earnings release, prior-year comparative",0001193125-26-100148,8-K,Period match only - document not rechecked
+20,GOOGL,2023-12-31,Alphabet 2024 Q4 earnings release,0001652044-25-000010,8-K,Period match only - document not rechecked
+21,GOOGL,2024-03-31,"Alphabet 2025 Q1 10-Q (company copy), prior-year comparative",0001652044-25-000043,10-Q,Period match only - document not rechecked
+22,GOOGL,2024-06-30,Alphabet 2024 Q2 10-Q (company copy),0001652044-24-000079,10-Q,Period match only - document not rechecked
+23,GOOGL,2024-09-30,Alphabet 2024 Q3 10-Q (company copy),0001652044-24-000118,10-Q,Period match only - document not rechecked
+24,GOOGL,2024-12-31,"Alphabet 2025 Q4 earnings release, previous year",0001652044-26-000012,8-K,Period match only - document not rechecked
+25,GOOGL,2025-06-30,"Alphabet 2026 Q2 earnings release, prior-year comparative",0001652044-26-000066,8-K,Period match only - document not rechecked
+26,GOOGL,2025-12-31,Alphabet 2025 Q4 earnings release,0001652044-26-000012,8-K,Period match only - document not rechecked
+27,GOOGL,2026-06-30,Alphabet 2026 Q2 earnings release,0001652044-26-000066,8-K,Period match only - document not rechecked
+28,AMZN,2023-12-31,Amazon 2023 Q4 earnings release,0001018724-24-000006,8-K,Period match only - document not rechecked
+29,AMZN,2024-03-31,"Amazon 2025 Q1 10-Q (company copy), prior-year comparative",0001018724-25-000036,10-Q,Period match only - document not rechecked
+30,AMZN,2024-09-30,Amazon 2024 Q3 10-Q (company copy),0001018724-24-000161,10-Q,Period match only - document not rechecked
+31,AMZN,2024-12-31,"Amazon 2025 Q4 earnings release, previous year",0001018724-26-000002,8-K,Period match only - document not rechecked
+32,AMZN,2025-03-31,Amazon 2025 Q1 10-Q (company copy),0001018724-25-000036,10-Q,Period match only - document not rechecked
+33,AMZN,2025-09-30,"Amazon 2026 Q3 10-Q (company copy), prior-year comparative",0001018724-26-000040,10-Q,Period match only - document not rechecked
+34,AMZN,2025-12-31,Amazon 2025 Q4 earnings release,0001018724-26-000002,8-K,Period match only - document not rechecked
+35,AMZN,2026-03-31,Amazon 2026 Q1 10-Q (company copy),0001018724-26-000014,10-Q,Period match only - document not rechecked
+36,AMZN,2026-06-30,Amazon 2026 Q2 10-Q (company copy),0001018724-26-000026,10-Q,Period match only - document not rechecked
+37,AMZN,2026-09-30,Amazon 2026 Q3 10-Q (company copy),0001018724-26-000040,10-Q,Period match only - document not rechecked

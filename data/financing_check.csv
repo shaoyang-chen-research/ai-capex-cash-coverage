@@ -1,0 +1,62 @@
+Company,YTD through,Residual USD,Omitted lines,Accession
+MSFT,2023-12-31,0,,0000950170-25-010491
+MSFT,2024-03-31,0,,0000950170-25-061046
+MSFT,2024-06-30,0,,0001193125-26-323660
+MSFT,2024-09-30,0,Debt proceeds,0001193125-25-256321
+MSFT,2024-12-31,0,Debt proceeds,0001193125-26-027207
+MSFT,2025-03-31,0,Debt proceeds,0001193125-26-191507
+MSFT,2025-06-30,0,,0001193125-26-323660
+MSFT,2025-09-30,0,Debt proceeds / Net short-term debt flows,0001193125-26-436133
+MSFT,2025-12-31,0,Debt proceeds,0001193125-26-027207
+MSFT,2026-03-31,0,Debt proceeds,0001193125-26-191507
+MSFT,2026-06-30,0,,0001193125-26-323660
+MSFT,2026-09-30,0,Debt proceeds / Net short-term debt flows,0001193125-26-436133
+GOOGL,2023-12-31,0,Common stock proceeds / Preferred stock proceeds / ProceedsFromPaymentsForOtherFinancingActivities,0001652044-26-000018
+GOOGL,2024-03-31,0,Common stock proceeds / Preferred stock proceeds / ProceedsFromPaymentsForOtherFinancingActivities,0001652044-25-000043
+GOOGL,2024-06-30,0,Common stock proceeds / Preferred stock proceeds / ProceedsFromPaymentsForOtherFinancingActivities,0001652044-25-000062
+GOOGL,2024-09-30,0,Common stock proceeds / Preferred stock proceeds / ProceedsFromPaymentsForOtherFinancingActivities,0001652044-25-000091
+GOOGL,2024-12-31,0,Common stock proceeds / Preferred stock proceeds / ProceedsFromPaymentsForOtherFinancingActivities,0001652044-26-000018
+GOOGL,2025-03-31,0,Common stock proceeds / Preferred stock proceeds / ProceedsFromPaymentsForOtherFinancingActivities,0001652044-26-000048
+GOOGL,2025-06-30,0,,0001652044-26-000071
+GOOGL,2025-09-30,0,,0001652044-26-000084
+GOOGL,2025-12-31,0,Common stock proceeds / Preferred stock proceeds / ProceedsFromPaymentsForOtherFinancingActivities,0001652044-26-000018
+GOOGL,2026-03-31,0,Common stock proceeds / Preferred stock proceeds / ProceedsFromPaymentsForOtherFinancingActivities,0001652044-26-000048
+GOOGL,2026-06-30,0,,0001652044-26-000071
+GOOGL,2026-09-30,0,,0001652044-26-000084
+AMZN,2023-12-31,0,Buybacks,0001018724-26-000004
+AMZN,2024-03-31,0,Buybacks,0001018724-25-000036
+AMZN,2024-06-30,0,Buybacks,0001018724-25-000086
+AMZN,2024-09-30,0,Buybacks,0001018724-25-000123
+AMZN,2024-12-31,0,Buybacks,0001018724-26-000004
+AMZN,2025-03-31,0,Buybacks,0001018724-26-000014
+AMZN,2025-06-30,0,Buybacks,0001018724-26-000026
+AMZN,2025-09-30,0,Buybacks,0001018724-26-000040
+AMZN,2025-12-31,0,Buybacks,0001018724-26-000004
+AMZN,2026-03-31,0,Buybacks,0001018724-26-000014
+AMZN,2026-06-30,0,Buybacks,0001018724-26-000026
+AMZN,2026-09-30,0,Buybacks,0001018724-26-000040
+META,2023-12-31,0,,0001628280-26-003942
+META,2024-03-31,0,Debt proceeds,0001326801-25-000054
+META,2024-06-30,0,Debt proceeds,0001628280-25-036791
+META,2024-09-30,0,,0001628280-25-047240
+META,2024-12-31,0,,0001628280-26-003942
+META,2025-03-31,0,Debt proceeds,0001628280-26-028526
+META,2025-06-30,0,,0001628280-26-050705
+META,2025-09-30,0,,0001628280-26-066773
+META,2025-12-31,0,,0001628280-26-003942
+META,2026-03-31,0,Debt proceeds,0001628280-26-028526
+META,2026-06-30,0,,0001628280-26-050705
+META,2026-09-30,0,,0001628280-26-066773
+ORCL,2023-11-30,0,Preferred stock proceeds,0000950170-24-134973
+ORCL,2024-02-29,0,Preferred stock proceeds,0000950170-25-037143
+ORCL,2024-05-31,0,,0001193125-26-277521
+ORCL,2024-08-31,0,Preferred stock proceeds,0001193125-25-200095
+ORCL,2024-11-30,0,Net short-term debt flows / Preferred stock proceeds,0001193125-25-315925
+ORCL,2025-02-28,0,Net short-term debt flows,0001193125-26-101045
+ORCL,2025-05-31,0,,0001193125-26-277521
+ORCL,2025-08-31,0,Debt proceeds / Preferred stock proceeds / Buybacks / PaymentsRelatedToTaxWithholdingForShareBasedCompensation,0001193125-26-389274
+ORCL,2025-11-30,0,Preferred stock proceeds / Buybacks / PaymentsRelatedToTaxWithholdingForShareBasedCompensation,0001193125-26-497485
+ORCL,2026-02-28,0,Net short-term debt flows,0001193125-26-101045
+ORCL,2026-05-31,0,,0001193125-26-277521
+ORCL,2026-08-31,0,Debt proceeds / Preferred stock proceeds / Buybacks / PaymentsRelatedToTaxWithholdingForShareBasedCompensation,0001193125-26-389274
+ORCL,2026-11-30,0,Preferred stock proceeds / Buybacks / PaymentsRelatedToTaxWithholdingForShareBasedCompensation,0001193125-26-497485

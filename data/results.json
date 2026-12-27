@@ -1,0 +1,2656 @@
+{
+ "MSFT": {
+  "quarters": {
+   "2023Q4": {
+    "end": "2023-12-31",
+    "OCF": 18853000000,
+    "Finance lease additions": 1796000000,
+    "Operating lease additions": 847000000,
+    "Finance lease principal": 288000000,
+    "Net financing cash flow": -10147000000,
+    "Capex": 9735000000,
+    "Debt proceeds": 10773000000,
+    "Debt repayments": 2916000000,
+    "Net short-term debt flows": -8490000000,
+    "Dividends": 5574000000,
+    "Buybacks": 4000000000,
+    "Change in deferred revenue": -5538000000,
+    "Finance lease liability": 20197000000,
+    "Operating lease liability": 16942000000,
+    "Cash and short-term investments": 81017000000,
+    "Net borrowing": -633000000,
+    "Change in cash and short-term investments": -62934000000
+   },
+   "2024Q1": {
+    "end": "2024-03-31",
+    "OCF": 31917000000,
+    "Finance lease additions": 3421000000,
+    "Operating lease additions": 1831000000,
+    "Finance lease principal": 323000000,
+    "Net financing cash flow": -18808000000,
+    "Capex": 10952000000,
+    "Debt proceeds": 6352000000,
+    "Debt repayments": 11589000000,
+    "Net short-term debt flows": -3810000000,
+    "Dividends": 5572000000,
+    "Buybacks": 4213000000,
+    "Change in deferred revenue": -645000000,
+    "Finance lease liability": 22905000000,
+    "Operating lease liability": 17882000000,
+    "Cash and short-term investments": 80021000000,
+    "Net borrowing": -9047000000,
+    "Change in cash and short-term investments": -996000000
+   },
+   "2024Q2": {
+    "end": "2024-06-30",
+    "OCF": 37195000000,
+    "Finance lease additions": 4712000000,
+    "Operating lease additions": 2221000000,
+    "Finance lease principal": 390000000,
+    "Net financing cash flow": -23563000000,
+    "Capex": 13873000000,
+    "Debt proceeds": 197000000,
+    "Debt repayments": 13065000000,
+    "Net short-term debt flows": -1142000000,
+    "Dividends": 5574000000,
+    "Buybacks": 4210000000,
+    "Change in deferred revenue": 15657000000,
+    "Finance lease liability": 27145000000,
+    "Operating lease liability": 19077000000,
+    "Cash and short-term investments": 75543000000,
+    "Net borrowing": -14010000000,
+    "Change in cash and short-term investments": -4478000000
+   },
+   "2024Q3": {
+    "end": "2024-09-30",
+    "OCF": 34180000000,
+    "Finance lease additions": 4332000000,
+    "Operating lease additions": 1892000000,
+    "Finance lease principal": 802000000,
+    "Net financing cash flow": -16576000000,
+    "Capex": 14923000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 966000000,
+    "Net short-term debt flows": -5746000000,
+    "Dividends": 5574000000,
+    "Buybacks": 4107000000,
+    "Change in deferred revenue": -5553000000,
+    "Finance lease liability": 31351000000,
+    "Operating lease liability": 20370000000,
+    "Cash and short-term investments": 78428000000,
+    "Net borrowing": -6712000000,
+    "Change in cash and short-term investments": 2885000000
+   },
+   "2024Q4": {
+    "end": "2024-12-31",
+    "OCF": 22291000000,
+    "Finance lease additions": 6435000000,
+    "Operating lease additions": 3099000000,
+    "Finance lease principal": 480000000,
+    "Net financing cash flow": -11243000000,
+    "Capex": 15804000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 0,
+    "Net short-term debt flows": 0,
+    "Dividends": 6170000000,
+    "Buybacks": 4986000000,
+    "Change in deferred revenue": -6338000000,
+    "Finance lease liability": 36077000000,
+    "Operating lease liability": 21862000000,
+    "Cash and short-term investments": 71555000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -6873000000
+   },
+   "2025Q1": {
+    "end": "2025-03-31",
+    "OCF": 37044000000,
+    "Finance lease additions": 3241000000,
+    "Operating lease additions": 1918000000,
+    "Finance lease principal": 352000000,
+    "Net financing cash flow": -13036000000,
+    "Capex": 16745000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 2250000000,
+    "Net short-term debt flows": 0,
+    "Dividends": 6169000000,
+    "Buybacks": 4781000000,
+    "Change in deferred revenue": -1032000000,
+    "Finance lease liability": 39214000000,
+    "Operating lease liability": 22924000000,
+    "Cash and short-term investments": 79618000000,
+    "Net borrowing": -2250000000,
+    "Change in cash and short-term investments": 8063000000
+   },
+   "2025Q2": {
+    "end": "2025-06-30",
+    "OCF": 42647000000,
+    "Finance lease additions": 6503000000,
+    "Operating lease additions": 917000000,
+    "Finance lease principal": 649000000,
+    "Net financing cash flow": -10844000000,
+    "Capex": 17079000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 0,
+    "Net short-term debt flows": 0,
+    "Dividends": 6169000000,
+    "Buybacks": 4546000000,
+    "Change in deferred revenue": 18361000000,
+    "Finance lease liability": 46172000000,
+    "Operating lease liability": 22861000000,
+    "Cash and short-term investments": 94565000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": 14947000000
+   },
+   "2025Q3": {
+    "end": "2025-09-30",
+    "OCF": 45057000000,
+    "Finance lease additions": 9147000000,
+    "Operating lease additions": 1417000000,
+    "Finance lease principal": 639000000,
+    "Net financing cash flow": -11799000000,
+    "Capex": 19394000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 0,
+    "Net short-term debt flows": 0,
+    "Dividends": 6169000000,
+    "Buybacks": 5650000000,
+    "Change in deferred revenue": -5418000000,
+    "Finance lease liability": 54434000000,
+    "Operating lease liability": 22733000000,
+    "Cash and short-term investments": 102012000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": 7447000000
+   },
+   "2025Q4": {
+    "end": "2025-12-31",
+    "OCF": 35758000000,
+    "Finance lease additions": 6330000000,
+    "Operating lease additions": 1477000000,
+    "Finance lease principal": 701000000,
+    "Net financing cash flow": -17617000000,
+    "Capex": 29876000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 3000000000,
+    "Net short-term debt flows": 0,
+    "Dividends": 6762000000,
+    "Buybacks": 7415000000,
+    "Change in deferred revenue": -7483000000,
+    "Finance lease liability": 60151000000,
+    "Operating lease liability": 22865000000,
+    "Cash and short-term investments": 89462000000,
+    "Net borrowing": -3000000000,
+    "Change in cash and short-term investments": -12550000000
+   },
+   "2026Q1": {
+    "end": "2026-03-31",
+    "OCF": 46679000000,
+    "Finance lease additions": 4009000000,
+    "Operating lease additions": 792000000,
+    "Finance lease principal": 839000000,
+    "Net financing cash flow": -11351000000,
+    "Capex": 30876000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 0,
+    "Net short-term debt flows": 0,
+    "Dividends": 6756000000,
+    "Buybacks": 4627000000,
+    "Change in deferred revenue": -166000000,
+    "Finance lease liability": 62932000000,
+    "Operating lease liability": 22238000000,
+    "Cash and short-term investments": 78272000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -11190000000
+   },
+   "2026Q2": {
+    "end": "2026-06-30",
+    "OCF": 55441000000,
+    "Finance lease additions": 5122000000,
+    "Operating lease additions": 869000000,
+    "Finance lease principal": 922000000,
+    "Net financing cash flow": -11779000000,
+    "Capex": 35802000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 0,
+    "Net short-term debt flows": 0,
+    "Dividends": 6758000000,
+    "Buybacks": 4579000000,
+    "Change in deferred revenue": 22428000000,
+    "Finance lease liability": 66594000000,
+    "Operating lease liability": 21925000000,
+    "Cash and short-term investments": 76843000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -1429000000
+   },
+   "2026Q3": {
+    "end": "2026-09-30",
+    "OCF": 58000000000,
+    "Finance lease additions": 5192000000,
+    "Operating lease additions": 6523000000,
+    "Finance lease principal": 1000000000,
+    "Net financing cash flow": -16640000000,
+    "Capex": 39367000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 4850000000,
+    "Net short-term debt flows": 0,
+    "Dividends": 6757000000,
+    "Buybacks": 4379000000,
+    "Change in deferred revenue": -5942000000,
+    "Finance lease liability": 70973000000,
+    "Operating lease liability": 27477000000,
+    "Cash and short-term investments": 64509000000,
+    "Net borrowing": -4850000000,
+    "Change in cash and short-term investments": -12334000000
+   }
+  },
+  "four": {
+   "Latest": {
+    "OCF": {
+     "v": 195878000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": 20653000000,
+     "how": "Sum of four quarters"
+    },
+    "Operating lease additions": {
+     "v": 9661000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease principal": {
+     "v": 3462000000,
+     "how": "Sum of four quarters"
+    },
+    "Net financing cash flow": {
+     "v": -57387000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 135921000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Debt repayments": {
+     "v": 7850000000,
+     "how": "Sum of four quarters"
+    },
+    "Net short-term debt flows": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Dividends": {
+     "v": 27033000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 21000000000,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": 8837000000,
+     "how": "Sum of four quarters"
+    },
+    "Quarter ends": [
+     "2025-12-31",
+     "2026-09-30"
+    ],
+    "Net borrowing": {
+     "v": -7850000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": -37503000000,
+     "how": "2026-09-30 less 2025-09-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 64509000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": 70973000000,
+     "how": "Closing balance"
+    },
+    "Ending operating lease liability": {
+     "v": 27477000000,
+     "how": "Closing balance"
+    },
+    "Ratios": {
+     "only": 0.6939064111334606,
+     "also": 0.8486660063917336,
+     "least": 0.74322792758758
+    }
+   },
+   "Two years earlier": {
+    "OCF": {
+     "v": 122145000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": 14261000000,
+     "how": "Sum of four quarters"
+    },
+    "Operating lease additions": {
+     "v": 6791000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease principal": {
+     "v": 1803000000,
+     "how": "Sum of four quarters"
+    },
+    "Net financing cash flow": {
+     "v": -69094000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 49483000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 17322000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt repayments": {
+     "v": 28536000000,
+     "how": "Sum of four quarters"
+    },
+    "Net short-term debt flows": {
+     "v": -19188000000,
+     "how": "Sum of four quarters"
+    },
+    "Dividends": {
+     "v": 22294000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 16530000000,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": 3921000000,
+     "how": "Sum of four quarters"
+    },
+    "Quarter ends": [
+     "2023-12-31",
+     "2024-09-30"
+    ],
+    "Net borrowing": {
+     "v": -30402000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": -65523000000,
+     "how": "2024-09-30 less 2023-09-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 78428000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": 31351000000,
+     "how": "Closing balance"
+    },
+    "Ending operating lease liability": {
+     "v": 20370000000,
+     "how": "Closing balance"
+    },
+    "Ratios": {
+     "only": 0.40511686929469076,
+     "also": 0.5774694011216177,
+     "least": 0.4607147243030824
+    }
+   }
+  }
+ },
+ "GOOGL": {
+  "quarters": {
+   "2023Q4": {
+    "end": "2023-12-31",
+    "OCF": 18915000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": null,
+    "Net financing cash flow": -19308000000,
+    "Capex": 11019000000,
+    "Debt proceeds": 1492000000,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": null,
+    "Dividends": 0,
+    "Buybacks": 16191000000,
+    "Change in deferred revenue": -165000000,
+    "Combined debt and finance lease repayments": 1929000000,
+    "Debt repayments": null,
+    "Finance lease liability": 1666000000,
+    "Operating lease liability": 15251000000,
+    "Cash and short-term investments": 110916000000,
+    "Net borrowing": null,
+    "Change in cash and short-term investments": -9019000000
+   },
+   "2024Q1": {
+    "end": "2024-03-31",
+    "OCF": 28848000000,
+    "Finance lease additions": 19000000,
+    "Operating lease additions": 404000000,
+    "Finance lease principal": 90000000,
+    "Net financing cash flow": -19714000000,
+    "Capex": 12012000000,
+    "Debt proceeds": 1982000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 0,
+    "Buybacks": 15696000000,
+    "Change in deferred revenue": -141000000,
+    "Combined debt and finance lease repayments": 3079000000,
+    "Debt repayments": 2989000000,
+    "Finance lease liability": 1672000000,
+    "Operating lease liability": 14831000000,
+    "Cash and short-term investments": 108090000000,
+    "Net borrowing": -1007000000,
+    "Change in cash and short-term investments": -2826000000
+   },
+   "2024Q2": {
+    "end": "2024-06-30",
+    "OCF": 26640000000,
+    "Finance lease additions": 146000000,
+    "Operating lease additions": 493000000,
+    "Finance lease principal": 97000000,
+    "Net financing cash flow": -20889000000,
+    "Capex": 13186000000,
+    "Debt proceeds": 2893000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 2466000000,
+    "Buybacks": 15684000000,
+    "Change in deferred revenue": 361000000,
+    "Combined debt and finance lease repayments": 2423000000,
+    "Debt repayments": 2326000000,
+    "Finance lease liability": 2280000000,
+    "Operating lease liability": 14563000000,
+    "Cash and short-term investments": 100725000000,
+    "Net borrowing": 567000000,
+    "Change in cash and short-term investments": -7365000000
+   },
+   "2024Q3": {
+    "end": "2024-09-30",
+    "OCF": 30698000000,
+    "Finance lease additions": 78000000,
+    "Operating lease additions": 683000000,
+    "Finance lease principal": 127000000,
+    "Net financing cash flow": -20094000000,
+    "Capex": 13061000000,
+    "Debt proceeds": 3819000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 2455000000,
+    "Buybacks": 15291000000,
+    "Change in deferred revenue": 640000000,
+    "Combined debt and finance lease repayments": 3449000000,
+    "Debt repayments": 3322000000,
+    "Finance lease liability": 2785000000,
+    "Operating lease liability": 14625000000,
+    "Cash and short-term investments": 93230000000,
+    "Net borrowing": 497000000,
+    "Change in cash and short-term investments": -7495000000
+   },
+   "2024Q4": {
+    "end": "2024-12-31",
+    "OCF": 39113000000,
+    "Finance lease additions": 70000000,
+    "Operating lease additions": 930000000,
+    "Finance lease principal": 91000000,
+    "Net financing cash flow": -19036000000,
+    "Capex": 14276000000,
+    "Debt proceeds": 4895000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 2442000000,
+    "Buybacks": 15551000000,
+    "Change in deferred revenue": 183000000,
+    "Combined debt and finance lease repayments": 3750000000,
+    "Debt repayments": 3659000000,
+    "Finance lease liability": 1677000000,
+    "Operating lease liability": 14578000000,
+    "Cash and short-term investments": 95657000000,
+    "Net borrowing": 1236000000,
+    "Change in cash and short-term investments": 2427000000
+   },
+   "2025Q1": {
+    "end": "2025-03-31",
+    "OCF": 36150000000,
+    "Finance lease additions": 523000000,
+    "Operating lease additions": 697000000,
+    "Finance lease principal": 192000000,
+    "Net financing cash flow": -20201000000,
+    "Capex": 17197000000,
+    "Debt proceeds": 4532000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 2434000000,
+    "Buybacks": 15068000000,
+    "Change in deferred revenue": 500000000,
+    "Combined debt and finance lease repayments": 4521000000,
+    "Debt repayments": 4329000000,
+    "Finance lease liability": 2061000000,
+    "Operating lease liability": 14551000000,
+    "Cash and short-term investments": 95328000000,
+    "Net borrowing": 203000000,
+    "Change in cash and short-term investments": -329000000
+   },
+   "2025Q2": {
+    "end": "2025-06-30",
+    "OCF": 27747000000,
+    "Finance lease additions": 83000000,
+    "Operating lease additions": 831000000,
+    "Finance lease principal": 110000000,
+    "Net financing cash flow": -5832000000,
+    "Capex": 22446000000,
+    "Debt proceeds": 26846000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 2543000000,
+    "Buybacks": 13238000000,
+    "Change in deferred revenue": 136000000,
+    "Combined debt and finance lease repayments": 13876000000,
+    "Debt repayments": 13766000000,
+    "Finance lease liability": 2102000000,
+    "Operating lease liability": 14959000000,
+    "Cash and short-term investments": 95148000000,
+    "Net borrowing": 13080000000,
+    "Change in cash and short-term investments": -180000000
+   },
+   "2025Q3": {
+    "end": "2025-09-30",
+    "OCF": 48414000000,
+    "Finance lease additions": 383000000,
+    "Operating lease additions": 1061000000,
+    "Finance lease principal": 92000000,
+    "Net financing cash flow": -18383000000,
+    "Capex": 23953000000,
+    "Debt proceeds": 6624000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 2536000000,
+    "Buybacks": 11504000000,
+    "Change in deferred revenue": 681000000,
+    "Combined debt and finance lease repayments": 7697000000,
+    "Debt repayments": 7605000000,
+    "Finance lease liability": 2388000000,
+    "Operating lease liability": 15205000000,
+    "Cash and short-term investments": 98496000000,
+    "Net borrowing": -981000000,
+    "Change in cash and short-term investments": 3348000000
+   },
+   "2025Q4": {
+    "end": "2025-12-31",
+    "OCF": 52402000000,
+    "Finance lease additions": 617000000,
+    "Operating lease additions": 1481000000,
+    "Finance lease principal": 1594000000,
+    "Net financing cash flow": 7028000000,
+    "Capex": 27851000000,
+    "Debt proceeds": 26562000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 2536000000,
+    "Buybacks": 5499000000,
+    "Change in deferred revenue": 1103000000,
+    "Combined debt and finance lease repayments": 6333000000,
+    "Debt repayments": 4739000000,
+    "Finance lease liability": 2500000000,
+    "Operating lease liability": 15954000000,
+    "Cash and short-term investments": 126843000000,
+    "Net borrowing": 21823000000,
+    "Change in cash and short-term investments": 28347000000
+   },
+   "2026Q1": {
+    "end": "2026-03-31",
+    "OCF": 45790000000,
+    "Finance lease additions": 211000000,
+    "Operating lease additions": 1075000000,
+    "Finance lease principal": 522000000,
+    "Net financing cash flow": 25077000000,
+    "Capex": 35674000000,
+    "Debt proceeds": 31379000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 2542000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 505000000,
+    "Combined debt and finance lease repayments": 1477000000,
+    "Debt repayments": 955000000,
+    "Finance lease liability": 2214000000,
+    "Operating lease liability": 16161000000,
+    "Cash and short-term investments": 126840000000,
+    "Net borrowing": 30424000000,
+    "Change in cash and short-term investments": -3000000
+   },
+   "2026Q2": {
+    "end": "2026-06-30",
+    "OCF": 39069000000,
+    "Finance lease additions": 691000000,
+    "Operating lease additions": 2664000000,
+    "Finance lease principal": 318000000,
+    "Net financing cash flow": 61243000000,
+    "Capex": 44924000000,
+    "Debt proceeds": 24847000000,
+    "Common stock proceeds": 30499000000,
+    "Preferred stock proceeds": 19063000000,
+    "Dividends": 2689000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 284000000,
+    "Combined debt and finance lease repayments": 3776000000,
+    "Debt repayments": 3458000000,
+    "Finance lease liability": 2590000000,
+    "Operating lease liability": 18037000000,
+    "Cash and short-term investments": 242474000000,
+    "Net borrowing": 21389000000,
+    "Change in cash and short-term investments": 115634000000
+   },
+   "2026Q3": {
+    "end": "2026-09-30",
+    "OCF": 42290000000,
+    "Finance lease additions": 2085000000,
+    "Operating lease additions": 3263000000,
+    "Finance lease principal": 1110000000,
+    "Net financing cash flow": 29437000000,
+    "Capex": 51355000000,
+    "Debt proceeds": 28996000000,
+    "Common stock proceeds": 12371000000,
+    "Preferred stock proceeds": 0,
+    "Dividends": 2936000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 2551000000,
+    "Combined debt and finance lease repayments": 3626000000,
+    "Debt repayments": 2516000000,
+    "Finance lease liability": 3705000000,
+    "Operating lease liability": 20508000000,
+    "Cash and short-term investments": 265098000000,
+    "Net borrowing": 26480000000,
+    "Change in cash and short-term investments": 22624000000
+   }
+  },
+  "four": {
+   "Latest": {
+    "OCF": {
+     "v": 179551000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": 3604000000,
+     "how": "Sum of four quarters"
+    },
+    "Operating lease additions": {
+     "v": 8483000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease principal": {
+     "v": 3544000000,
+     "how": "Sum of four quarters"
+    },
+    "Net financing cash flow": {
+     "v": 122785000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 159804000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 111784000000,
+     "how": "Sum of four quarters"
+    },
+    "Common stock proceeds": {
+     "v": 42870000000,
+     "how": "Sum of four quarters"
+    },
+    "Preferred stock proceeds": {
+     "v": 19063000000,
+     "how": "Sum of four quarters"
+    },
+    "Dividends": {
+     "v": 10703000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 5499000000,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": 4443000000,
+     "how": "Sum of four quarters"
+    },
+    "Combined debt and finance lease repayments": {
+     "v": 15212000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt repayments": {
+     "v": 11668000000,
+     "how": "Sum of four quarters"
+    },
+    "Quarter ends": [
+     "2025-12-31",
+     "2026-09-30"
+    ],
+    "Net borrowing": {
+     "v": 100116000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": 166602000000,
+     "how": "2026-09-30 less 2025-09-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 265098000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": 3705000000,
+     "how": "Closing balance"
+    },
+    "Ending operating lease liability": {
+     "v": 20508000000,
+     "how": "Closing balance"
+    },
+    "Ratios": {
+     "only": 0.8900201057081275,
+     "also": 0.9573380265217125,
+     "least": 0.9372657350836253
+    }
+   },
+   "Two years earlier": {
+    "OCF": {
+     "v": 105101000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": null,
+     "how": "Missing: 2023-12-31 YTD available through 2023-12-31 but missing through 2023-09-30 value"
+    },
+    "Operating lease additions": {
+     "v": null,
+     "how": "Missing: 2023-12-31 YTD available through 2023-12-31 but missing through 2023-09-30 value"
+    },
+    "Finance lease principal": {
+     "v": null,
+     "how": "Missing: 2023-12-31 YTD available through 2023-12-31 but missing through 2023-09-30 value"
+    },
+    "Net financing cash flow": {
+     "v": -80005000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 49278000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 10186000000,
+     "how": "Sum of four quarters"
+    },
+    "Common stock proceeds": {
+     "v": null,
+     "how": "Missing: 2023-12-31 YTD available through 2023-12-31 but missing through 2023-09-30 value"
+    },
+    "Preferred stock proceeds": {
+     "v": null,
+     "how": "Missing: 2023-12-31 YTD available through 2023-12-31 but missing through 2023-09-30 value"
+    },
+    "Dividends": {
+     "v": 4921000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 62862000000,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": 695000000,
+     "how": "Sum of four quarters"
+    },
+    "Combined debt and finance lease repayments": {
+     "v": 10880000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt repayments": {
+     "v": null,
+     "how": "Missing: 2023-12-31 Unverified: No separate quarterly finance lease principal"
+    },
+    "Quarter ends": [
+     "2023-12-31",
+     "2024-09-30"
+    ],
+    "Net borrowing": {
+     "v": null,
+     "how": "Missing: 2023-12-31 Unverified: No separate quarterly finance lease principal"
+    },
+    "Change in cash and short-term investments": {
+     "v": -26705000000,
+     "how": "2024-09-30 less 2023-09-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 93230000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": 2785000000,
+     "how": "Closing balance"
+    },
+    "Ending operating lease liability": {
+     "v": 14625000000,
+     "how": "Current + noncurrent"
+    },
+    "Ratios": {
+     "only": 0.46886328388883075,
+     "also": null,
+     "least": null
+    }
+   }
+  }
+ },
+ "AMZN": {
+  "quarters": {
+   "2023Q4": {
+    "end": "2023-12-31",
+    "OCF": 42465000000,
+    "Finance lease additions": 211000000,
+    "Operating lease additions": 2977000000,
+    "Finance lease principal": 779000000,
+    "Net financing cash flow": -6746000000,
+    "Capex": 14588000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 290000000,
+    "Short-term proceeds": 734000000,
+    "Short-term repayments": 6338000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 3629000000,
+    "Finance lease liability": 12109000000,
+    "Operating lease liability": 75639000000,
+    "Cash and short-term investments": 86780000000,
+    "Net borrowing": -5894000000,
+    "Change in cash and short-term investments": 22611000000
+   },
+   "2024Q1": {
+    "end": "2024-03-31",
+    "OCF": 18989000000,
+    "Finance lease additions": 42000000,
+    "Operating lease additions": 3753000000,
+    "Finance lease principal": 770000000,
+    "Net financing cash flow": -1256000000,
+    "Capex": 14925000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 330000000,
+    "Short-term proceeds": 338000000,
+    "Short-term repayments": 404000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 1568000000,
+    "Finance lease liability": 11240000000,
+    "Operating lease liability": 76019000000,
+    "Cash and short-term investments": 85074000000,
+    "Net borrowing": -396000000,
+    "Change in cash and short-term investments": -1706000000
+   },
+   "2024Q2": {
+    "end": "2024-06-30",
+    "OCF": 25281000000,
+    "Finance lease additions": 181000000,
+    "Operating lease additions": 3911000000,
+    "Finance lease principal": 538000000,
+    "Net financing cash flow": -4490000000,
+    "Capex": 17620000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 4169000000,
+    "Short-term proceeds": 525000000,
+    "Short-term repayments": 229000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 407000000,
+    "Finance lease liability": 10827000000,
+    "Operating lease liability": 77432000000,
+    "Cash and short-term investments": 89092000000,
+    "Net borrowing": -3873000000,
+    "Change in cash and short-term investments": 4018000000
+   },
+   "2024Q3": {
+    "end": "2024-09-30",
+    "OCF": 25971000000,
+    "Finance lease additions": 186000000,
+    "Operating lease additions": 3571000000,
+    "Finance lease principal": 402000000,
+    "Net financing cash flow": -2758000000,
+    "Capex": 22620000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 2183000000,
+    "Short-term proceeds": 1725000000,
+    "Short-term repayments": 1820000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 421000000,
+    "Finance lease liability": 10819000000,
+    "Operating lease liability": 79677000000,
+    "Cash and short-term investments": 88051000000,
+    "Net borrowing": -2278000000,
+    "Change in cash and short-term investments": -1041000000
+   },
+   "2024Q4": {
+    "end": "2024-12-31",
+    "OCF": 45636000000,
+    "Finance lease additions": 445000000,
+    "Operating lease additions": 4189000000,
+    "Finance lease principal": 333000000,
+    "Net financing cash flow": -3308000000,
+    "Capex": 27834000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 2500000000,
+    "Short-term proceeds": 2554000000,
+    "Short-term repayments": 2607000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 1611000000,
+    "Finance lease liability": 10602000000,
+    "Operating lease liability": 79596000000,
+    "Cash and short-term investments": 101202000000,
+    "Net borrowing": -2553000000,
+    "Change in cash and short-term investments": 13151000000
+   },
+   "2025Q1": {
+    "end": "2025-03-31",
+    "OCF": 17015000000,
+    "Finance lease additions": 54000000,
+    "Operating lease additions": 4321000000,
+    "Finance lease principal": 410000000,
+    "Net financing cash flow": -47000000,
+    "Capex": 25019000000,
+    "Debt proceeds": 746000000,
+    "Debt repayments": 0,
+    "Short-term proceeds": 1815000000,
+    "Short-term repayments": 2082000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 728000000,
+    "Finance lease liability": 10383000000,
+    "Operating lease liability": 81731000000,
+    "Cash and short-term investments": 94565000000,
+    "Net borrowing": 479000000,
+    "Change in cash and short-term investments": -6637000000
+   },
+   "2025Q2": {
+    "end": "2025-06-30",
+    "OCF": 32515000000,
+    "Finance lease additions": 937000000,
+    "Operating lease additions": 4621000000,
+    "Finance lease principal": 411000000,
+    "Net financing cash flow": -2539000000,
+    "Capex": 32183000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 2751000000,
+    "Short-term proceeds": 2093000000,
+    "Short-term repayments": 1392000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": -119000000,
+    "Finance lease liability": 11203000000,
+    "Operating lease liability": 84991000000,
+    "Cash and short-term investments": 93180000000,
+    "Net borrowing": -2050000000,
+    "Change in cash and short-term investments": -1385000000
+   },
+   "2025Q3": {
+    "end": "2025-09-30",
+    "OCF": 35525000000,
+    "Finance lease additions": 977000000,
+    "Operating lease additions": 5057000000,
+    "Finance lease principal": 351000000,
+    "Net financing cash flow": -44000000,
+    "Capex": 35095000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 1008000000,
+    "Short-term proceeds": 3223000000,
+    "Short-term repayments": 1826000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": -632000000,
+    "Finance lease liability": 11765000000,
+    "Operating lease liability": 86233000000,
+    "Cash and short-term investments": 94197000000,
+    "Net borrowing": 389000000,
+    "Change in cash and short-term investments": 1017000000
+   },
+   "2025Q4": {
+    "end": "2025-12-31",
+    "OCF": 54459000000,
+    "Finance lease additions": 943000000,
+    "Operating lease additions": 5931000000,
+    "Finance lease principal": 385000000,
+    "Net financing cash flow": 12291000000,
+    "Capex": 39522000000,
+    "Debt proceeds": 14927000000,
+    "Debt repayments": 1262000000,
+    "Short-term proceeds": 2189000000,
+    "Short-term repayments": 3126000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": -191000000,
+    "Finance lease liability": 12286000000,
+    "Operating lease liability": 89252000000,
+    "Cash and short-term investments": 123029000000,
+    "Net borrowing": 12728000000,
+    "Change in cash and short-term investments": 28832000000
+   },
+   "2026Q1": {
+    "end": "2026-03-31",
+    "OCF": 26032000000,
+    "Finance lease additions": 1565000000,
+    "Operating lease additions": 6239000000,
+    "Finance lease principal": 468000000,
+    "Net financing cash flow": 52767000000,
+    "Capex": 44203000000,
+    "Debt proceeds": 53441000000,
+    "Debt repayments": 0,
+    "Short-term proceeds": 6018000000,
+    "Short-term repayments": 6109000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 355000000,
+    "Finance lease liability": 13325000000,
+    "Operating lease liability": 91617000000,
+    "Cash and short-term investments": 143089000000,
+    "Net borrowing": 53350000000,
+    "Change in cash and short-term investments": 20060000000
+   },
+   "2026Q2": {
+    "end": "2026-06-30",
+    "OCF": 45387000000,
+    "Finance lease additions": 563000000,
+    "Operating lease additions": 7670000000,
+    "Finance lease principal": 395000000,
+    "Net financing cash flow": 10146000000,
+    "Capex": 54208000000,
+    "Debt proceeds": 13557000000,
+    "Debt repayments": 2752000000,
+    "Short-term proceeds": 9368000000,
+    "Short-term repayments": 9573000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": -281000000,
+    "Finance lease liability": 13451000000,
+    "Operating lease liability": 96320000000,
+    "Cash and short-term investments": 122988000000,
+    "Net borrowing": 10600000000,
+    "Change in cash and short-term investments": -20101000000
+   },
+   "2026Q3": {
+    "end": "2026-09-30",
+    "OCF": 42422000000,
+    "Finance lease additions": 1472000000,
+    "Operating lease additions": 7407000000,
+    "Finance lease principal": 433000000,
+    "Net financing cash flow": 48935000000,
+    "Capex": 77259000000,
+    "Debt proceeds": 48102000000,
+    "Debt repayments": 7000000,
+    "Short-term proceeds": 5307000000,
+    "Short-term repayments": 3927000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": 3281000000,
+    "Finance lease liability": 14495000000,
+    "Operating lease liability": 100288000000,
+    "Cash and short-term investments": 114226000000,
+    "Net borrowing": 49475000000,
+    "Change in cash and short-term investments": -8762000000
+   }
+  },
+  "four": {
+   "Latest": {
+    "OCF": {
+     "v": 168300000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": 4543000000,
+     "how": "Sum of four quarters"
+    },
+    "Operating lease additions": {
+     "v": 27247000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease principal": {
+     "v": 1681000000,
+     "how": "Sum of four quarters"
+    },
+    "Net financing cash flow": {
+     "v": 124139000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 215192000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 130027000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt repayments": {
+     "v": 4021000000,
+     "how": "Sum of four quarters"
+    },
+    "Short-term proceeds": {
+     "v": 22882000000,
+     "how": "Sum of four quarters"
+    },
+    "Short-term repayments": {
+     "v": 22735000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": 3164000000,
+     "how": "Sum of four quarters"
+    },
+    "Quarter ends": [
+     "2025-12-31",
+     "2026-09-30"
+    ],
+    "Net borrowing": {
+     "v": 126153000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": 20029000000,
+     "how": "2026-09-30 less 2025-09-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 114226000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": 14495000000,
+     "how": "Closing balance"
+    },
+    "Ending operating lease liability": {
+     "v": 100288000000,
+     "how": "Closing balance"
+    },
+    "Ratios": {
+     "only": 1.2786215092097446,
+     "also": 1.4675103980986335,
+     "least": 1.4405169340463457
+    }
+   },
+   "Two years earlier": {
+    "OCF": {
+     "v": 112706000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": 620000000,
+     "how": "Sum of four quarters"
+    },
+    "Operating lease additions": {
+     "v": 14212000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease principal": {
+     "v": 2489000000,
+     "how": "Sum of four quarters"
+    },
+    "Net financing cash flow": {
+     "v": -15250000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 69753000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Debt repayments": {
+     "v": 6972000000,
+     "how": "Sum of four quarters"
+    },
+    "Short-term proceeds": {
+     "v": 3322000000,
+     "how": "Sum of four quarters"
+    },
+    "Short-term repayments": {
+     "v": 8791000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": 6025000000,
+     "how": "Sum of four quarters"
+    },
+    "Quarter ends": [
+     "2023-12-31",
+     "2024-09-30"
+    ],
+    "Net borrowing": {
+     "v": -12441000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": 23882000000,
+     "how": "2024-09-30 less 2023-09-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 88051000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": 10819000000,
+     "how": "Closing balance"
+    },
+    "Ending operating lease liability": {
+     "v": 79677000000,
+     "how": "Closing balance"
+    },
+    "Ratios": {
+     "only": 0.6188934040778663,
+     "also": 0.7504924316362926,
+     "least": 0.7449913935371675
+    }
+   }
+  }
+ },
+ "META": {
+  "quarters": {
+   "2023Q4": {
+    "end": "2023-12-31",
+    "OCF": 19404000000,
+    "Finance lease additions": 128000000,
+    "Operating lease additions": 1328000000,
+    "Finance lease principal": 307000000,
+    "Net financing cash flow": -8401000000,
+    "Capex": 7592000000,
+    "Debt proceeds": 0,
+    "Dividends": 0,
+    "Buybacks": 5942000000,
+    "Change in deferred revenue": null,
+    "Finance lease liability": 690000000,
+    "Operating lease liability": 18849000000,
+    "Cash and short-term investments": 65403000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": 4280000000
+   },
+   "2024Q1": {
+    "end": "2024-03-31",
+    "OCF": 19246000000,
+    "Finance lease additions": null,
+    "Operating lease additions": 908000000,
+    "Finance lease principal": 315000000,
+    "Net financing cash flow": -19767000000,
+    "Capex": 6400000000,
+    "Debt proceeds": 0,
+    "Dividends": 1273000000,
+    "Buybacks": 15008000000,
+    "Change in deferred revenue": null,
+    "Finance lease liability": null,
+    "Operating lease liability": 19246000000,
+    "Cash and short-term investments": 58120000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -7283000000
+   },
+   "2024Q2": {
+    "end": "2024-06-30",
+    "OCF": 19370000000,
+    "Finance lease additions": null,
+    "Operating lease additions": 889000000,
+    "Finance lease principal": 299000000,
+    "Net financing cash flow": -11178000000,
+    "Capex": 8173000000,
+    "Debt proceeds": 0,
+    "Dividends": 1266000000,
+    "Buybacks": 6299000000,
+    "Change in deferred revenue": null,
+    "Finance lease liability": null,
+    "Operating lease liability": 19602000000,
+    "Cash and short-term investments": 58080000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -40000000
+   },
+   "2024Q3": {
+    "end": "2024-09-30",
+    "OCF": 24724000000,
+    "Finance lease additions": null,
+    "Operating lease additions": 1103000000,
+    "Finance lease principal": 944000000,
+    "Net financing cash flow": -4371000000,
+    "Capex": 8258000000,
+    "Debt proceeds": 10432000000,
+    "Dividends": 1263000000,
+    "Buybacks": 8818000000,
+    "Change in deferred revenue": null,
+    "Finance lease liability": null,
+    "Operating lease liability": 20224000000,
+    "Cash and short-term investments": 70900000000,
+    "Net borrowing": 10432000000,
+    "Change in cash and short-term investments": 12820000000
+   },
+   "2024Q4": {
+    "end": "2024-12-31",
+    "OCF": 27988000000,
+    "Finance lease additions": null,
+    "Operating lease additions": 884000000,
+    "Finance lease principal": 411000000,
+    "Net financing cash flow": -5465000000,
+    "Capex": 14425000000,
+    "Debt proceeds": 0,
+    "Dividends": 1270000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": null,
+    "Finance lease liability": 709000000,
+    "Operating lease liability": 20234000000,
+    "Cash and short-term investments": 77815000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": 6915000000
+   },
+   "2025Q1": {
+    "end": "2025-03-31",
+    "OCF": 24026000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 751000000,
+    "Net financing cash flow": -19495000000,
+    "Capex": 12941000000,
+    "Debt proceeds": 0,
+    "Dividends": 1329000000,
+    "Buybacks": 12754000000,
+    "Change in deferred revenue": null,
+    "Finance lease liability": null,
+    "Operating lease liability": 20690000000,
+    "Cash and short-term investments": 70230000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -7585000000
+   },
+   "2025Q2": {
+    "end": "2025-06-30",
+    "OCF": 25561000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 474000000,
+    "Net financing cash flow": -15977000000,
+    "Capex": 16538000000,
+    "Debt proceeds": 0,
+    "Dividends": 1327000000,
+    "Buybacks": 10167000000,
+    "Change in deferred revenue": null,
+    "Finance lease liability": null,
+    "Operating lease liability": 20728000000,
+    "Cash and short-term investments": 47071000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -23159000000
+   },
+   "2025Q3": {
+    "end": "2025-09-30",
+    "OCF": 29999000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 545000000,
+    "Net financing cash flow": -10047000000,
+    "Capex": 18829000000,
+    "Debt proceeds": 0,
+    "Dividends": 1330000000,
+    "Buybacks": 3327000000,
+    "Change in deferred revenue": null,
+    "Finance lease liability": null,
+    "Operating lease liability": 22226000000,
+    "Cash and short-term investments": 44448000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -2623000000
+   },
+   "2025Q4": {
+    "end": "2025-12-31",
+    "OCF": 36214000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 754000000,
+    "Net financing cash flow": 25149000000,
+    "Capex": 21383000000,
+    "Debt proceeds": 29906000000,
+    "Dividends": 1338000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": null,
+    "Finance lease liability": 1184000000,
+    "Operating lease liability": 25153000000,
+    "Cash and short-term investments": 81592000000,
+    "Net borrowing": 29906000000,
+    "Change in cash and short-term investments": 37144000000
+   },
+   "2026Q1": {
+    "end": "2026-03-31",
+    "OCF": 32226000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 843000000,
+    "Net financing cash flow": -6553000000,
+    "Capex": 18997000000,
+    "Debt proceeds": 0,
+    "Dividends": 1346000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": null,
+    "Finance lease liability": null,
+    "Operating lease liability": 28021000000,
+    "Cash and short-term investments": 81180000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -412000000
+   },
+   "2026Q2": {
+    "end": "2026-06-30",
+    "OCF": 31862000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 962000000,
+    "Net financing cash flow": 15967000000,
+    "Capex": 30116000000,
+    "Debt proceeds": 24910000000,
+    "Dividends": 1353000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": null,
+    "Finance lease liability": null,
+    "Operating lease liability": 28654000000,
+    "Cash and short-term investments": 90260000000,
+    "Net borrowing": 24910000000,
+    "Change in cash and short-term investments": 9080000000
+   },
+   "2026Q3": {
+    "end": "2026-09-30",
+    "OCF": 32785000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 964000000,
+    "Net financing cash flow": -6732000000,
+    "Capex": 33942000000,
+    "Debt proceeds": 0,
+    "Dividends": 1361000000,
+    "Buybacks": 0,
+    "Change in deferred revenue": null,
+    "Finance lease liability": null,
+    "Operating lease liability": 31173000000,
+    "Cash and short-term investments": 82449000000,
+    "Net borrowing": 0,
+    "Change in cash and short-term investments": -7811000000
+   }
+  },
+  "four": {
+   "Latest": {
+    "OCF": {
+     "v": 133087000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": null,
+     "how": "Missing: 2025-12-31 YTD available through 2025-12-31 but missing through 2025-09-30 value / 2026-03-31 10-Q or 10-K missing value through 2026-03-31  / 2026-06-30 10-Q or 10-K missing value through 2026-06-30  / 2026-09-30 10-Q or 10-K missing value through 2026-09-30 "
+    },
+    "Operating lease additions": {
+     "v": null,
+     "how": "Missing: 2025-12-31 YTD available through 2025-12-31 but missing through 2025-09-30 value / 2026-03-31 10-Q or 10-K missing value through 2026-03-31  / 2026-06-30 10-Q or 10-K missing value through 2026-06-30  / 2026-09-30 10-Q or 10-K missing value through 2026-09-30 "
+    },
+    "Finance lease principal": {
+     "v": 3523000000,
+     "how": "Sum of four quarters"
+    },
+    "Net financing cash flow": {
+     "v": 27831000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 104438000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 54816000000,
+     "how": "Sum of four quarters"
+    },
+    "Dividends": {
+     "v": 5398000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": null,
+     "how": "Missing: 2025-12-31 10-Q or 10-K missing value through 2025-12-31  / 2026-03-31 10-Q or 10-K missing value through 2026-03-31  / 2026-06-30 10-Q or 10-K missing value through 2026-06-30  / 2026-09-30 10-Q or 10-K missing value through 2026-09-30 "
+    },
+    "Quarter ends": [
+     "2025-12-31",
+     "2026-09-30"
+    ],
+    "Net borrowing": {
+     "v": 54816000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": 38001000000,
+     "how": "2026-09-30 less 2025-09-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 82449000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": null,
+     "how": "10-Q or 10-K missing 2026-09-30 balance"
+    },
+    "Ending operating lease liability": {
+     "v": 31173000000,
+     "how": "Current + noncurrent"
+    },
+    "Ratios": {
+     "only": 0.7847347975384523,
+     "also": null,
+     "least": null
+    }
+   },
+   "Two years earlier": {
+    "OCF": {
+     "v": 82744000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": null,
+     "how": "Missing: 2024-03-31 10-Q or 10-K missing value through 2024-03-31  / 2024-06-30 10-Q or 10-K missing value through 2024-06-30  / 2024-09-30 10-Q or 10-K missing value through 2024-09-30 "
+    },
+    "Operating lease additions": {
+     "v": 4228000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease principal": {
+     "v": 1865000000,
+     "how": "Sum of four quarters"
+    },
+    "Net financing cash flow": {
+     "v": -43717000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 30423000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 10432000000,
+     "how": "Sum of four quarters"
+    },
+    "Dividends": {
+     "v": 3802000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 36067000000,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": null,
+     "how": "Missing: 2023-12-31 10-Q or 10-K missing value through 2023-12-31  / 2024-03-31 10-Q or 10-K missing value through 2024-03-31  / 2024-06-30 10-Q or 10-K missing value through 2024-06-30  / 2024-09-30 10-Q or 10-K missing value through 2024-09-30 "
+    },
+    "Quarter ends": [
+     "2023-12-31",
+     "2024-09-30"
+    ],
+    "Net borrowing": {
+     "v": 10432000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": 9777000000,
+     "how": "2024-09-30 less 2023-09-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 70900000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": null,
+     "how": "10-Q or 10-K missing 2024-09-30 balance"
+    },
+    "Ending operating lease liability": {
+     "v": 20224000000,
+     "how": "Current + noncurrent"
+    },
+    "Ratios": {
+     "only": 0.3676762061297496,
+     "also": null,
+     "least": 0.4187735666634439
+    }
+   },
+   "FY 2025": {
+    "OCF": {
+     "v": 115800000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": 613000000,
+     "how": "Reported full year"
+    },
+    "Operating lease additions": {
+     "v": 7017000000,
+     "how": "Reported full year"
+    },
+    "Finance lease principal": {
+     "v": 2524000000,
+     "how": "Sum of four quarters"
+    },
+    "Net financing cash flow": {
+     "v": -20370000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 69691000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 29906000000,
+     "how": "Sum of four quarters"
+    },
+    "Dividends": {
+     "v": 5324000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 26248000000,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": null,
+     "how": "Missing: 2025-03-31 10-Q or 10-K missing value through 2025-03-31  / 2025-06-30 10-Q or 10-K missing value through 2025-06-30  / 2025-09-30 10-Q or 10-K missing value through 2025-09-30  / 2025-12-31 10-Q or 10-K missing value through 2025-12-31 "
+    },
+    "Quarter ends": [
+     "2025-03-31",
+     "2025-12-31"
+    ],
+    "Net borrowing": {
+     "v": 29906000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": 3777000000,
+     "how": "2025-12-31 less 2024-12-31"
+    },
+    "Ending cash and short-term investments": {
+     "v": 81592000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": 1184000000,
+     "how": "Closing balance"
+    },
+    "Ending operating lease liability": {
+     "v": 25153000000,
+     "how": "Closing balance"
+    },
+    "Ratios": {
+     "only": 0.6018221070811745,
+     "also": 0.6677115716753023,
+     "least": 0.6624179620034543
+    }
+   }
+  }
+ },
+ "ORCL": {
+  "quarters": {
+   "2023Q4": {
+    "end": "2023-11-30",
+    "OCF": 143000000,
+    "Finance lease additions": 0,
+    "Operating lease additions": null,
+    "Finance lease principal": null,
+    "Net financing cash flow": -2289000000,
+    "Capex": 1080000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 2500000000,
+    "Net short-term debt flows": 2311000000,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1099000000,
+    "Buybacks": 450000000,
+    "Customer advances": 0,
+    "Change in deferred revenue": -2168000000,
+    "Capex-related short-term financing": 0,
+    "Finance lease liability": null,
+    "Operating lease liability": null,
+    "Cash and short-term investments": 8690000000,
+    "Net borrowing": -189000000,
+    "Change in cash and short-term investments": -3393000000
+   },
+   "2024Q1": {
+    "end": "2024-02-29",
+    "OCF": 5475000000,
+    "Finance lease additions": 0,
+    "Operating lease additions": null,
+    "Finance lease principal": null,
+    "Net financing cash flow": -2463000000,
+    "Capex": 1674000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 0,
+    "Net short-term debt flows": -813000000,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1099000000,
+    "Buybacks": 450000000,
+    "Customer advances": 0,
+    "Change in deferred revenue": 154000000,
+    "Capex-related short-term financing": 0,
+    "Finance lease liability": null,
+    "Operating lease liability": null,
+    "Cash and short-term investments": 9904000000,
+    "Net borrowing": -813000000,
+    "Change in cash and short-term investments": 1214000000
+   },
+   "2024Q2": {
+    "end": "2024-05-31",
+    "OCF": 6081000000,
+    "Finance lease additions": 0,
+    "Operating lease additions": null,
+    "Finance lease principal": null,
+    "Net financing cash flow": -2274000000,
+    "Capex": 2798000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 0,
+    "Net short-term debt flows": -1103000000,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1102000000,
+    "Buybacks": 152000000,
+    "Customer advances": 0,
+    "Change in deferred revenue": 353000000,
+    "Capex-related short-term financing": 0,
+    "Finance lease liability": 0,
+    "Operating lease liability": 7545000000,
+    "Cash and short-term investments": 10661000000,
+    "Net borrowing": -1103000000,
+    "Change in cash and short-term investments": 757000000
+   },
+   "2024Q3": {
+    "end": "2024-08-31",
+    "OCF": 7427000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 0,
+    "Net financing cash flow": -4585000000,
+    "Capex": 2303000000,
+    "Debt proceeds": 5627000000,
+    "Debt repayments": 7630000000,
+    "Net short-term debt flows": -396000000,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1103000000,
+    "Buybacks": 150000000,
+    "Customer advances": 0,
+    "Change in deferred revenue": 2305000000,
+    "Capex-related short-term financing": 0,
+    "Finance lease liability": null,
+    "Operating lease liability": null,
+    "Cash and short-term investments": 10911000000,
+    "Net borrowing": -2399000000,
+    "Change in cash and short-term investments": 250000000
+   },
+   "2024Q4": {
+    "end": "2024-11-30",
+    "OCF": 1304000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 0,
+    "Net financing cash flow": 2938000000,
+    "Capex": 3970000000,
+    "Debt proceeds": 6210000000,
+    "Debt repayments": 2070000000,
+    "Net short-term debt flows": 0,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1118000000,
+    "Buybacks": 150000000,
+    "Customer advances": 0,
+    "Change in deferred revenue": -1851000000,
+    "Capex-related short-term financing": 0,
+    "Finance lease liability": null,
+    "Operating lease liability": null,
+    "Cash and short-term investments": 11311000000,
+    "Net borrowing": 4140000000,
+    "Change in cash and short-term investments": 400000000
+   },
+   "2025Q1": {
+    "end": "2025-02-28",
+    "OCF": 5933000000,
+    "Finance lease additions": null,
+    "Operating lease additions": null,
+    "Finance lease principal": 8000000,
+    "Net financing cash flow": 6559000000,
+    "Capex": 5862000000,
+    "Debt proceeds": 7711000000,
+    "Debt repayments": 71000000,
+    "Net short-term debt flows": 0,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1119000000,
+    "Buybacks": 150000000,
+    "Customer advances": 0,
+    "Change in deferred revenue": -419000000,
+    "Capex-related short-term financing": 0,
+    "Finance lease liability": 900000000,
+    "Operating lease liability": 12000000000,
+    "Cash and short-term investments": 17823000000,
+    "Net borrowing": 7640000000,
+    "Change in cash and short-term investments": 6512000000
+   },
+   "2025Q2": {
+    "end": "2025-05-31",
+    "OCF": 6157000000,
+    "Finance lease additions": 2019000000,
+    "Operating lease additions": 1566000000,
+    "Finance lease principal": 19000000,
+    "Net financing cash flow": -3814000000,
+    "Capex": 9080000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 6070000000,
+    "Net short-term debt flows": 2285000000,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1403000000,
+    "Buybacks": 150000000,
+    "Customer advances": 0,
+    "Change in deferred revenue": 119000000,
+    "Capex-related short-term financing": 1422000000,
+    "Finance lease liability": 2934000000,
+    "Operating lease liability": 13450000000,
+    "Cash and short-term investments": 11203000000,
+    "Net borrowing": -3785000000,
+    "Change in cash and short-term investments": -6620000000
+   },
+   "2025Q3": {
+    "end": "2025-08-31",
+    "OCF": 8140000000,
+    "Finance lease additions": 1122000000,
+    "Operating lease additions": 3181000000,
+    "Finance lease principal": 86000000,
+    "Net financing cash flow": 210000000,
+    "Capex": 8502000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 1052000000,
+    "Net short-term debt flows": -238000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1413000000,
+    "Buybacks": 95000000,
+    "Customer advances": 0,
+    "Change in deferred revenue": 2550000000,
+    "Capex-related short-term financing": 1958000000,
+    "Finance lease liability": 4017000000,
+    "Operating lease liability": 16290000000,
+    "Cash and short-term investments": 11005000000,
+    "Net borrowing": -1290000000,
+    "Change in cash and short-term investments": -198000000
+   },
+   "2025Q4": {
+    "end": "2025-11-30",
+    "OCF": 2066000000,
+    "Finance lease additions": 1020000000,
+    "Operating lease additions": 2881000000,
+    "Finance lease principal": 113000000,
+    "Net financing cash flow": 14487000000,
+    "Capex": 12033000000,
+    "Debt proceeds": 17880000000,
+    "Debt repayments": 1070000000,
+    "Net short-term debt flows": -74000000,
+    "Common stock proceeds": 0,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1435000000,
+    "Buybacks": 0,
+    "Customer advances": 0,
+    "Change in deferred revenue": -2083000000,
+    "Capex-related short-term financing": -760000000,
+    "Finance lease liability": 4976000000,
+    "Operating lease liability": 18679000000,
+    "Cash and short-term investments": 19766000000,
+    "Net borrowing": 16736000000,
+    "Change in cash and short-term investments": 8761000000
+   },
+   "2026Q1": {
+    "end": "2026-02-28",
+    "OCF": 7151000000,
+    "Finance lease additions": 1277000000,
+    "Operating lease additions": 2775000000,
+    "Finance lease principal": 87000000,
+    "Net financing cash flow": 31498000000,
+    "Capex": 18635000000,
+    "Debt proceeds": 26664000000,
+    "Debt repayments": 71000000,
+    "Net short-term debt flows": null,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": 4954000000,
+    "Dividends": 1437000000,
+    "Buybacks": 0,
+    "Customer advances": null,
+    "Change in deferred revenue": -217000000,
+    "Capex-related short-term financing": null,
+    "Finance lease liability": 6250000000,
+    "Operating lease liability": 21310000000,
+    "Cash and short-term investments": 39132000000,
+    "Net borrowing": null,
+    "Change in cash and short-term investments": 19366000000
+   },
+   "2026Q2": {
+    "end": "2026-05-31",
+    "OCF": 14620000000,
+    "Finance lease additions": 1527000000,
+    "Operating lease additions": 9409000000,
+    "Finance lease principal": null,
+    "Net financing cash flow": -5911000000,
+    "Capex": 16493000000,
+    "Debt proceeds": 1549000000,
+    "Debt repayments": 4749000000,
+    "Net short-term debt flows": null,
+    "Common stock proceeds": null,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1502000000,
+    "Buybacks": 0,
+    "Customer advances": null,
+    "Change in deferred revenue": null,
+    "Capex-related short-term financing": null,
+    "Finance lease liability": 7701000000,
+    "Operating lease liability": 30190000000,
+    "Cash and short-term investments": 31894000000,
+    "Net borrowing": null,
+    "Change in cash and short-term investments": -7238000000
+   },
+   "2026Q3": {
+    "end": "2026-08-31",
+    "OCF": 23103000000,
+    "Finance lease additions": 1539000000,
+    "Operating lease additions": 4903000000,
+    "Finance lease principal": null,
+    "Net financing cash flow": 13111000000,
+    "Capex": 28499000000,
+    "Debt proceeds": 0,
+    "Debt repayments": 4202000000,
+    "Net short-term debt flows": 0,
+    "Common stock proceeds": 19909000000,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1565000000,
+    "Buybacks": 0,
+    "Customer advances": 11400000000,
+    "Change in deferred revenue": null,
+    "Capex-related short-term financing": -830000000,
+    "Finance lease liability": 9185000000,
+    "Operating lease liability": 34621000000,
+    "Cash and short-term investments": 37077000000,
+    "Net borrowing": -4202000000,
+    "Change in cash and short-term investments": 5183000000
+   },
+   "2026Q4": {
+    "end": "2026-11-30",
+    "OCF": 6407000000,
+    "Finance lease additions": 1425000000,
+    "Operating lease additions": 8805000000,
+    "Finance lease principal": null,
+    "Net financing cash flow": 22558000000,
+    "Capex": 30825000000,
+    "Debt proceeds": 9951000000,
+    "Debt repayments": 443000000,
+    "Net short-term debt flows": 0,
+    "Common stock proceeds": 9877000000,
+    "Preferred stock proceeds": 0,
+    "Dividends": 1606000000,
+    "Buybacks": 0,
+    "Customer advances": 500000000,
+    "Change in deferred revenue": null,
+    "Capex-related short-term financing": 4839000000,
+    "Finance lease liability": 10515000000,
+    "Operating lease liability": 42488000000,
+    "Cash and short-term investments": 34738000000,
+    "Net borrowing": 9508000000,
+    "Change in cash and short-term investments": -2339000000
+   }
+  },
+  "four": {
+   "Latest": {
+    "OCF": {
+     "v": 51281000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": 5768000000,
+     "how": "Sum of four quarters"
+    },
+    "Operating lease additions": {
+     "v": 25892000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease principal": {
+     "v": null,
+     "how": "Missing: 2026-05-31 10-Q or 10-K missing value through 2026-05-31  / 2026-08-31 10-Q or 10-K missing value through 2026-08-31  / 2026-11-30 10-Q or 10-K missing value through 2026-11-30 "
+    },
+    "Net financing cash flow": {
+     "v": 61256000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 94452000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 38164000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt repayments": {
+     "v": 9465000000,
+     "how": "Sum of four quarters"
+    },
+    "Net short-term debt flows": {
+     "v": -1973000000,
+     "how": "Full year less prior YTD plus current YTD"
+    },
+    "Common stock proceeds": {
+     "v": 29786000000,
+     "how": "Lower bound. From 2025-11-30 through 2026-05-31, combined public and employee proceeds of 141 USD million, excluded because inseparable"
+    },
+    "Preferred stock proceeds": {
+     "v": 4954000000,
+     "how": "Sum of four quarters"
+    },
+    "Dividends": {
+     "v": 6110000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Customer advances": {
+     "v": 16500000000,
+     "how": "Full year less prior YTD plus current YTD"
+    },
+    "Change in deferred revenue": {
+     "v": null,
+     "how": "Missing: 2026-05-31 10-Q or 10-K missing value through 2026-05-31  / 2026-08-31 10-Q or 10-K missing value through 2026-08-31  / 2026-11-30 10-Q or 10-K missing value through 2026-11-30 "
+    },
+    "Capex-related short-term financing": {
+     "v": 6156000000,
+     "how": "Full year less prior YTD plus current YTD"
+    },
+    "Quarter ends": [
+     "2026-02-28",
+     "2026-11-30"
+    ],
+    "Net borrowing": {
+     "v": 26726000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": 14972000000,
+     "how": "2026-11-30 less 2025-11-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 34738000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": 10515000000,
+     "how": "Closing balance"
+    },
+    "Ending operating lease liability": {
+     "v": 42488000000,
+     "how": "Closing balance"
+    },
+    "Ratios": {
+     "only": 1.8418517579610383,
+     "also": 2.4592344143054934,
+     "least": 2.3467561085002244
+    }
+   },
+   "Two years earlier": {
+    "OCF": {
+     "v": 20287000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": null,
+     "how": "Missing: 2024-08-31 10-Q or 10-K missing value through 2024-08-31  / 2024-11-30 10-Q or 10-K missing value through 2024-11-30 "
+    },
+    "Operating lease additions": {
+     "v": null,
+     "how": "Missing: 2024-02-29 10-Q or 10-K missing value through 2024-02-29  / 2024-05-31 YTD available through 2024-05-31 but missing through 2024-02-29 value / 2024-08-31 10-Q or 10-K missing value through 2024-08-31  / 2024-11-30 10-Q or 10-K missing value through 2024-11-30 "
+    },
+    "Finance lease principal": {
+     "v": null,
+     "how": "Missing: 2024-02-29 10-Q or 10-K missing value through 2024-02-29  / 2024-05-31 10-Q or 10-K missing value through 2024-05-31 "
+    },
+    "Net financing cash flow": {
+     "v": -6384000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 10745000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 11837000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt repayments": {
+     "v": 9700000000,
+     "how": "Sum of four quarters"
+    },
+    "Net short-term debt flows": {
+     "v": -2312000000,
+     "how": "Sum of four quarters"
+    },
+    "Common stock proceeds": {
+     "v": 0,
+     "how": "Lower bound. From 2023-11-30 through 2024-05-31, combined public and employee proceeds of 316 USD million, excluded because inseparable"
+    },
+    "Preferred stock proceeds": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Dividends": {
+     "v": 4422000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 902000000,
+     "how": "Sum of four quarters"
+    },
+    "Customer advances": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Change in deferred revenue": {
+     "v": 961000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex-related short-term financing": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Quarter ends": [
+     "2024-02-29",
+     "2024-11-30"
+    ],
+    "Net borrowing": {
+     "v": -175000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": 2621000000,
+     "how": "2024-11-30 less 2023-11-30"
+    },
+    "Ending cash and short-term investments": {
+     "v": 11311000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": null,
+     "how": "10-Q or 10-K missing 2024-11-30 balance"
+    },
+    "Ending operating lease liability": {
+     "v": null,
+     "how": "10-Q or 10-K missing 2024-11-30 balance"
+    },
+    "Ratios": {
+     "only": 0.529649529255188,
+     "also": null,
+     "least": null
+    }
+   },
+   "Through 2026-08-31": {
+    "OCF": {
+     "v": 46940000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease additions": {
+     "v": 5363000000,
+     "how": "Sum of four quarters"
+    },
+    "Operating lease additions": {
+     "v": 19968000000,
+     "how": "Sum of four quarters"
+    },
+    "Finance lease principal": {
+     "v": null,
+     "how": "Missing: 2026-05-31 10-Q or 10-K missing value through 2026-05-31  / 2026-08-31 10-Q or 10-K missing value through 2026-08-31 "
+    },
+    "Net financing cash flow": {
+     "v": 53185000000,
+     "how": "Sum of four quarters"
+    },
+    "Capex": {
+     "v": 75660000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt proceeds": {
+     "v": 46093000000,
+     "how": "Sum of four quarters"
+    },
+    "Debt repayments": {
+     "v": 10092000000,
+     "how": "Sum of four quarters"
+    },
+    "Net short-term debt flows": {
+     "v": -2047000000,
+     "how": "Full year less prior YTD plus current YTD"
+    },
+    "Common stock proceeds": {
+     "v": 19909000000,
+     "how": "Lower bound. From 2025-08-31 through 2026-05-31, combined public and employee proceeds of 279 USD million, excluded because inseparable"
+    },
+    "Preferred stock proceeds": {
+     "v": 4954000000,
+     "how": "Sum of four quarters"
+    },
+    "Dividends": {
+     "v": 5939000000,
+     "how": "Sum of four quarters"
+    },
+    "Buybacks": {
+     "v": 0,
+     "how": "Sum of four quarters"
+    },
+    "Customer advances": {
+     "v": 16000000000,
+     "how": "Full year less prior YTD plus current YTD"
+    },
+    "Change in deferred revenue": {
+     "v": null,
+     "how": "Missing: 2026-05-31 10-Q or 10-K missing value through 2026-05-31  / 2026-08-31 10-Q or 10-K missing value through 2026-08-31 "
+    },
+    "Capex-related short-term financing": {
+     "v": 557000000,
+     "how": "Full year less prior YTD plus current YTD"
+    },
+    "Quarter ends": [
+     "2025-11-30",
+     "2026-08-31"
+    ],
+    "Net borrowing": {
+     "v": 33954000000,
+     "how": "Proceeds less repayments including short-term flows (debt only)"
+    },
+    "Change in cash and short-term investments": {
+     "v": 26072000000,
+     "how": "2026-08-31 less 2025-08-31"
+    },
+    "Ending cash and short-term investments": {
+     "v": 37077000000,
+     "how": "Cash and equivalents plus short-term securities"
+    },
+    "Ending finance lease liability": {
+     "v": 9185000000,
+     "how": "Closing balance"
+    },
+    "Ending operating lease liability": {
+     "v": 34621000000,
+     "how": "Closing balance"
+    },
+    "Ratios": {
+     "only": 1.611844908393694,
+     "also": 2.1514912654452494,
+     "least": 2.037239028547081
+    }
+   }
+  }
+ },
+ "Windows": [
+  [
+   "2023Q4 to 2024Q3",
+   {
+    "names": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "ocf": 422696000000,
+    "capex": 198937000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.47063847303972595,
+    "only_full": 0.5077091432440143,
+    "also_full": 0.660503893958297
+   },
+   {
+    "names": [
+     "MSFT",
+     "AMZN"
+    ],
+    "ocf": 234851000000,
+    "capex": 119236000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.5077091432440143,
+    "only_full": 0.5077091432440143,
+    "also_full": 0.660503893958297
+   }
+  ],
+  [
+   "2024Q1 to 2024Q4",
+   {
+    "names": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "ocf": 458087000000,
+    "capex": 228342000000,
+    "full": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "only": 0.4984686315044959,
+    "only_full": 0.4984686315044959,
+    "also_full": 0.609820841892479
+   },
+   {
+    "names": [
+     "MSFT",
+     "AMZN"
+    ],
+    "ocf": 241460000000,
+    "capex": 138551000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.57380518512383,
+    "only_full": 0.57380518512383,
+    "also_full": 0.7569452497308042
+   }
+  ],
+  [
+   "2024Q2 to 2025Q1",
+   {
+    "names": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "ocf": 473322000000,
+    "capex": 255955000000,
+    "full": [
+     "MSFT",
+     "GOOGL",
+     "AMZN"
+    ],
+    "only": 0.54076294784523,
+    "only_full": 0.5624340560000424,
+    "also_full": 0.6905523124804488
+   },
+   {
+    "names": [
+     "MSFT",
+     "AMZN"
+    ],
+    "ocf": 244613000000,
+    "capex": 154438000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.6313564691982846,
+    "only_full": 0.6313564691982846,
+    "also_full": 0.8141268043807974
+   }
+  ],
+  [
+   "2024Q3 to 2025Q2",
+   {
+    "names": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "ocf": 493306000000,
+    "capex": 291349000000,
+    "full": [
+     "MSFT",
+     "GOOGL",
+     "AMZN"
+    ],
+    "only": 0.5906050200078653,
+    "only_full": 0.6117205062824962,
+    "also_full": 0.7410174242404868
+   },
+   {
+    "names": [
+     "MSFT",
+     "AMZN"
+    ],
+    "ocf": 257299000000,
+    "capex": 172207000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.6692874826563647,
+    "only_full": 0.6692874826563647,
+    "also_full": 0.8506368077606209
+   }
+  ],
+  [
+   "2024Q4 to 2025Q3",
+   {
+    "names": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "ocf": 536728000000,
+    "capex": 329758000000,
+    "full": [
+     "MSFT",
+     "GOOGL",
+     "AMZN"
+    ],
+    "only": 0.6143856851142478,
+    "only_full": 0.6222125390885324,
+    "also_full": 0.7570266151544667
+   },
+   {
+    "names": [
+     "MSFT",
+     "AMZN"
+    ],
+    "ocf": 277730000000,
+    "capex": 189153000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.6810679436863141,
+    "only_full": 0.6810679436863141,
+    "also_full": 0.872901739099125
+   }
+  ],
+  [
+   "2025Q1 to 2025Q4",
+   {
+    "names": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "ocf": 580533000000,
+    "capex": 376051000000,
+    "full": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "only": 0.6477685161739298,
+    "only_full": 0.6477685161739298,
+    "also_full": 0.7633467864875898
+   },
+   {
+    "names": [
+     "MSFT",
+     "AMZN"
+    ],
+    "ocf": 300020000000,
+    "capex": 214913000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.7163289114059063,
+    "only_full": 0.7163289114059063,
+    "also_full": 0.8956202919805346
+   }
+  ],
+  [
+   "2025Q2 to 2026Q1",
+   {
+    "names": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "ocf": 617025000000,
+    "capex": 433899000000,
+    "full": [
+     "MSFT",
+     "GOOGL",
+     "AMZN"
+    ],
+    "only": 0.703211377172724,
+    "only_full": 0.7264378074134171,
+    "also_full": 0.8534171695147305
+   },
+   {
+    "names": [
+     "MSFT",
+     "AMZN"
+    ],
+    "ocf": 318672000000,
+    "capex": 248228000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.7789451222573681,
+    "only_full": 0.7789451222573681,
+    "also_full": 0.9573793744037756
+   }
+  ],
+  [
+   "2025Q3 to 2026Q2",
+   {
+    "names": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "ocf": 660314000000,
+    "capex": 510703000000,
+    "full": [
+     "MSFT",
+     "GOOGL",
+     "AMZN"
+    ],
+    "only": 0.7734244616954964,
+    "only_full": 0.7950333293711663,
+    "also_full": 0.9201076200017736
+   },
+   {
+    "names": [
+     "MSFT",
+     "AMZN"
+    ],
+    "ocf": 344338000000,
+    "capex": 288976000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.8392219272923697,
+    "only_full": 0.8392219272923697,
+    "also_full": 1.0079747225110212
+   }
+  ],
+  [
+   "2025Q4 to 2026Q3",
+   {
+    "names": [
+     "MSFT",
+     "GOOGL",
+     "AMZN",
+     "META"
+    ],
+    "ocf": 676816000000,
+    "capex": 615355000000,
+    "full": [
+     "MSFT",
+     "GOOGL",
+     "AMZN"
+    ],
+    "only": 0.9091909765726579,
+    "only_full": 0.9396537613406679,
+    "also_full": 1.0761022494661863
+   },
+   {
+    "names": [
+     "MSFT",
+     "AMZN"
+    ],
+    "ocf": 364178000000,
+    "capex": 351113000000,
+    "full": [
+     "MSFT",
+     "AMZN"
+    ],
+    "only": 0.9641246862797863,
+    "only_full": 0.9641246862797863,
+    "also_full": 1.134656678876813
+   }
+  ]
+ ],
+ "Group": {
+  "Latest": {
+   "names": [
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META"
+   ],
+   "ocf": 676816000000,
+   "capex": 615355000000,
+   "full": [
+    "MSFT",
+    "GOOGL",
+    "AMZN"
+   ],
+   "only": 0.9091909765726579,
+   "only_full": 0.9396537613406679,
+   "also_full": 1.0761022494661863
+  },
+  "Two years earlier": {
+   "names": [
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META"
+   ],
+   "ocf": 422696000000,
+   "capex": 198937000000,
+   "full": [
+    "MSFT",
+    "AMZN"
+   ],
+   "only": 0.47063847303972595,
+   "only_full": 0.5077091432440143,
+   "also_full": 0.660503893958297
+  }
+ }
+}
